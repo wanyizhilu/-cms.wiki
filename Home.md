@@ -1,23 +1,26 @@
-**Home**
-**magicblack edited this page on 6 Sep · 10 revisions**
-**欢迎来到苹果CMS维基百科,相关文档相关资料尽在此!**
+Home
+magicblack edited this page on 6 Sep · 10 revisions
+欢迎来到苹果CMS维基百科,相关文档相关资料尽在此!
 
-**严正声明：**
-**请在合法的前提下使用！本程序仅供内部测试学习！**
+***
 
-**倡导富强、民主、文明、和谐,倡导、平等、公正、法治,倡导爱、敬业、信、友善,积极培育和践行社会主义核心价值观。**
+严正声明：
+请在合法的前提下使用！本程序仅供内部测试学习！
 
-**程序下载：**
-**https://www.lanzous.com/b204882**
+倡导富强、民主、文明、和谐,倡导、平等、公正、法治,倡导爱、敬业、信、友善,积极培育和践行社会主义核心价值观。
 
-**教程下载：**
-**https://www.lanzous.com/b256378**
+程序下载：
+https://www.lanzous.com/b204882
 
-**模板下载：**
-**https://www.lanzous.com/b355667**
+教程下载：
+https://www.lanzous.com/b256378
 
-**插件下载：**
-**https://www.lanzous.com/b355668**
+模板下载：
+https://www.lanzous.com/b355667
 
-**友情提醒：**
-**想了解更多内容，请点击右侧菜单进入查看详情。**
+插件下载：
+https://www.lanzous.com/b355668
+
+友情提醒：
+想了解更多内容，请点击右侧菜单进入查看详情。
+***
