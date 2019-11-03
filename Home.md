@@ -1,11 +1,23 @@
-[https://www.mytheme.cn/maccms.html](https://www.mytheme.cn/maccms.html)程序下载：
+Home
+magicblack edited this page on 6 Sep · 10 revisions
+欢迎来到苹果CMS维基百科,相关文档相关资料尽在此!
+
+严正声明：
+请在合法的前提下使用！本程序仅供内部测试学习！
+
+倡导富强、民主、文明、和谐,倡导、平等、公正、法治,倡导爱、敬业、信、友善,积极培育和践行社会主义核心价值观。
+
+程序下载：
 https://www.lanzous.com/b204882
 
-[教程下载](https://www.mytheme.cn/maccms.html)教程下载：
+教程下载：
 https://www.lanzous.com/b256378
 
-****模板下载：
+模板下载：
 https://www.lanzous.com/b355667
 
-> 插件下载：
+插件下载：
 https://www.lanzous.com/b355668
+
+友情提醒：
+想了解更多内容，请点击右侧菜单进入查看详情。
