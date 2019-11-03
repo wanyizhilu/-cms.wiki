@@ -17,3 +17,7 @@ https://www.lanzous.com/b355668
 
 友情提醒：
 想了解更多内容，请点击右侧菜单进入查看详情。
+
+
+官方原版程序GIT下载
+https://github.com/magicblack?tab=repositories
